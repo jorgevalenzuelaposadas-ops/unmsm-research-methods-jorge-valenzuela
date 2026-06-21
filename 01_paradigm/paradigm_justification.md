@@ -1,24 +1,24 @@
-\# Paradigm Justification Statement
+# Paradigm Justification Statement
 
 
 
-\*\*Course:\*\* Research Methods and Scientific Integrity in AI and Advanced Technologies
+**Course:** Research Methods and Scientific Integrity in AI and Advanced Technologies
 
-\*\*Program:\*\* Doctoral Program in Deep Technologies – UNMSM
+**Program:** Doctoral Program in Deep Technologies – UNMSM
 
-\*\*Author:\*\* Jorge M. Valenzuela P.
-
-
-
-\---
+**Author:** Jorge M. Valenzuela P.
 
 
 
-\## 1. Research Topic \& Context
+---
 
 
 
-Peru and Latin America are rapidly adopting AI services from global providers such as OpenAI, Google, Microsoft, AWS, and Anthropic to support strategic decision-making in government and financial sectors. However, existing AI governance frameworks focus mainly on ethics, transparency, accountability, safety, and operational risks, while largely ignoring the emerging problem of \*\*cognitive infrastructure dependency\*\*: the structural reliance on external AI systems to sustain organisational reasoning and strategic judgment.
+## 1. Research Topic & Context
+
+
+
+Peru and Latin America are rapidly adopting AI services from global providers such as OpenAI, Google, Microsoft, AWS, and Anthropic to support strategic decision-making in government and financial sectors. However, existing AI governance frameworks focus mainly on ethics, transparency, accountability, safety, and operational risks, while largely ignoring the emerging problem of **cognitive infrastructure dependency**: the structural reliance on external AI systems to sustain organisational reasoning and strategic judgment.
 
 
 
@@ -30,11 +30,11 @@ The long-term concern is not only operational interruption when AI services fail
 
 
 
-\---
+---
 
 
 
-\## 2. Research Gap
+## 2. Research Gap
 
 
 
@@ -46,11 +46,11 @@ This creates a gap between AI governance and organisational strategic autonomy. 
 
 
 
-\---
+---
 
 
 
-\## 3. Preliminary Research Question
+## 3. Preliminary Research Question
 
 
 
@@ -58,21 +58,21 @@ How can a governance framework for AI dependency and cognitive infrastructure re
 
 
 
-\*\*Long-term research question:\*\*
+**Long-term research question:**
 
 How can organisations preserve sovereign strategic reasoning capabilities in environments increasingly mediated by external AI infrastructures?
 
 
 
-\---
+---
 
 
 
-\## 4. Chosen Paradigm \& Justification
+## 4. Chosen Paradigm & Justification
 
 
 
-This research adopts a \*\*Pragmatic Mixed-Methods paradigm\*\* implemented through a \*\*Design Science Research (DSR)\*\* orientation.
+This research adopts a **Pragmatic Mixed-Methods paradigm** implemented through a **Design Science Research (DSR)** orientation.
 
 
 
@@ -92,11 +92,11 @@ Therefore, the study requires an integrated approach:
 
 
 
-\* \*\*Quantitative phase:\*\* dependency audits, institutional surveys, and regulatory gap analysis.
+* **Quantitative phase:** dependency audits, institutional surveys, and regulatory gap analysis.
 
-\* \*\*Qualitative phase:\*\* expert interviews and institutional case studies exploring how AI reshapes organisational judgment and strategic processes.
+* **Qualitative phase:** expert interviews and institutional case studies exploring how AI reshapes organisational judgment and strategic processes.
 
-\* \*\*Constructive phase:\*\* iterative design and validation of a Cognitive Infrastructure Resilience Framework (CIRF).
+* **Constructive phase:** iterative design and validation of a Cognitive Infrastructure Resilience Framework (CIRF).
 
 
 
@@ -104,11 +104,11 @@ This integration enables rigorous diagnosis, interpretive understanding, and pra
 
 
 
-\---
+---
 
 
 
-\## 5. Implications and Expected Contribution
+## 5. Implications and Expected Contribution
 
 
 
@@ -120,13 +120,13 @@ The methodological approach will combine:
 
 
 
-\* Design Science Research.
+* Design Science Research.
 
-\* Explanatory Sequential Mixed Methods.
+* Explanatory Sequential Mixed Methods.
 
-\* Institutional Case Studies.
+* Institutional Case Studies.
 
-\* Documentary and regulatory analysis.
+* Documentary and regulatory analysis.
 
 
 
@@ -134,25 +134,25 @@ The expected contributions are:
 
 
 
-1\. \*\*Conceptual contribution:\*\* operationalising “cognitive infrastructure,” “cognitive dependency,” and “cognitive sovereignty” as governable organisational constructs.
+1\. **Conceptual contribution:** operationalising “cognitive infrastructure,” “cognitive dependency,” and “cognitive sovereignty” as governable organisational constructs.
 
-2\. \*\*Empirical contribution:\*\* exploratory analysis of AI dependency in Peruvian public and financial institutions.
+2\. **Empirical contribution:** exploratory analysis of AI dependency in Peruvian public and financial institutions.
 
-3\. \*\*Prescriptive contribution:\*\* development of a Cognitive Infrastructure Resilience Framework (CIRF) with governance recommendations for PCM, SBS, BCRP, and other institutional actors.
+3\. **Prescriptive contribution:** development of a Cognitive Infrastructure Resilience Framework (CIRF) with governance recommendations for PCM, SBS, BCRP, and other institutional actors.
 
-4\. \*\*Theoretical contribution:\*\* initial explanation of how external AI dependency may evolve into organisational cognitive atrophy.
-
-
-
-\---
+4\. **Theoretical contribution:** initial explanation of how external AI dependency may evolve into organisational cognitive atrophy.
 
 
 
-\## 6. Alignment with Doctoral Research Agenda
+---
 
 
 
-This work constitutes the foundational conceptual layer of a broader doctoral research agenda on \*\*Cognitive Infrastructure Governance\*\*.
+## 6. Alignment with Doctoral Research Agenda
+
+
+
+This work constitutes the foundational conceptual layer of a broader doctoral research agenda on **Cognitive Infrastructure Governance**.
 
 
 
@@ -160,15 +160,15 @@ Future research phases may include:
 
 
 
-\* Cognitive Dependency Index (CDI).
+* Cognitive Dependency Index (CDI).
 
-\* Cognitive Infrastructure Resilience Framework (CIRF).
+* Cognitive Infrastructure Resilience Framework (CIRF).
 
-\* Cognitive Sovereignty Assessment Model.
+* Cognitive Sovereignty Assessment Model.
 
-\* Governance reference architecture for AI-mediated organisations.
+* Governance reference architecture for AI-mediated organisations.
 
-\* Regulatory recommendations for Peru and Latin America.
+* Regulatory recommendations for Peru and Latin America.
 
 
 
@@ -176,11 +176,11 @@ The research is aligned with doctoral-level inquiry because it addresses an emer
 
 
 
-\---
+---
 
 
 
-\## 7. One Core Doubt or Tension
+## 7. One Core Doubt or Tension
 
 
 
@@ -200,11 +200,11 @@ This limitation is not merely methodological; it may itself become a finding: co
 
 
 
-\---
+---
 
 
 
-\## 8. AI Use Disclosure
+## 8. AI Use Disclosure
 
 
 
@@ -216,33 +216,33 @@ The research problem definition, paradigm selection, theoretical framing, method
 
 
 
-\---
+---
 
 
 
-\## 9. References
+## 9. References
 
 
 
-Creswell, J. W., \& Creswell, J. D. (2023). \*Research Design: Qualitative, Quantitative, and Mixed Methods Approaches\* (6th ed.). SAGE.
+Creswell, J. W., & Creswell, J. D. (2023). *Research Design: Qualitative, Quantitative, and Mixed Methods Approaches* (6th ed.). SAGE.
 
 
 
-Hevner, A. R., March, S. T., Park, J., \& Ram, S. (2004). Design science in information systems research. \*MIS Quarterly, 28\*(1), 75–105.
+Hevner, A. R., March, S. T., Park, J., & Ram, S. (2004). Design science in information systems research. *MIS Quarterly, 28*(1), 75–105.
 
 
 
-Yin, R. K. (2018). \*Case Study Research and Applications: Design and Methods\* (6th ed.). SAGE.
+Yin, R. K. (2018). *Case Study Research and Applications: Design and Methods* (6th ed.). SAGE.
 
 
 
-OECD. (2019). \*OECD Principles on Artificial Intelligence\*.
+OECD. (2019). *OECD Principles on Artificial Intelligence*.
 
 
 
-NIST. (2023). \*Artificial Intelligence Risk Management Framework (AI RMF 1.0)\*.
+NIST. (2023). *Artificial Intelligence Risk Management Framework (AI RMF 1.0)*.
 
 
 
-Presidencia del Consejo de Ministros del Perú. (2026). \*Estrategia Nacional de Inteligencia Artificial 2026–2030\*.
+Presidencia del Consejo de Ministros del Perú. (2026). *Estrategia Nacional de Inteligencia Artificial 2026–2030*.
 
