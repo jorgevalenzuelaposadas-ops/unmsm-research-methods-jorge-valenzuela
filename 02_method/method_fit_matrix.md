@@ -1,20 +1,20 @@
-\# Method Fit Matrix
+# Method Fit Matrix
 
 
 
-\*\*Course:\*\* Research Methods and Scientific Integrity in AI and Advanced Technologies
+**Course:** Research Methods and Scientific Integrity in AI and Advanced Technologies
 
-\*\*Program:\*\* Doctoral Program in Deep Technologies – UNMSM
+**Program:** Doctoral Program in Deep Technologies – UNMSM
 
-\*\*Author:\*\* Jorge M. Valenzuela P.
-
-
-
-\---
+**Author:** Jorge M. Valenzuela P.
 
 
 
-\# 1. Research Problem
+---
+
+
+
+# 1. Research Problem
 
 
 
@@ -26,7 +26,7 @@ The central concern is not merely that organisations use external AI services, b
 
 
 
-This phenomenon is referred to in this research as \*\*Cognitive Infrastructure Dependency (CID)\*\*.
+This phenomenon is referred to in this research as **Cognitive Infrastructure Dependency (CID)**.
 
 
 
@@ -34,11 +34,11 @@ The research seeks to understand, measure, and govern this emerging dependency w
 
 
 
-\---
+---
 
 
 
-\# 2. Candidate Research Methods
+# 2. Candidate Research Methods
 
 
 
@@ -46,11 +46,11 @@ The following methodological alternatives were evaluated.
 
 
 
-\## Method A: Design Science Research (DSR)
+## Method A: Design Science Research (DSR)
 
 
 
-\### Purpose
+### Purpose
 
 
 
@@ -58,7 +58,7 @@ To design and evaluate an artefact capable of addressing a real-world problem.
 
 
 
-\### Potential Contribution
+### Potential Contribution
 
 
 
@@ -66,39 +66,39 @@ Development of a Cognitive Infrastructure Resilience Framework (CIRF).
 
 
 
-\### Strengths
+### Strengths
 
 
 
-\* Produces actionable solutions.
+* Produces actionable solutions.
 
-\* Suitable for governance framework design.
+* Suitable for governance framework design.
 
-\* Strong alignment with enterprise architecture and digital governance.
+* Strong alignment with enterprise architecture and digital governance.
 
-\* Widely used in Information Systems research.
-
-
-
-\### Limitations
+* Widely used in Information Systems research.
 
 
 
-\* May underemphasise social and organisational dimensions.
-
-\* Requires empirical validation.
+### Limitations
 
 
 
-\---
+* May underemphasise social and organisational dimensions.
+
+* Requires empirical validation.
 
 
 
-\## Method B: Case Study Research
+---
 
 
 
-\### Purpose
+## Method B: Case Study Research
+
+
+
+### Purpose
 
 
 
@@ -106,7 +106,7 @@ To investigate a phenomenon within its real-world context.
 
 
 
-\### Potential Contribution
+### Potential Contribution
 
 
 
@@ -114,37 +114,37 @@ Understanding how AI dependency emerges inside institutions.
 
 
 
-\### Strengths
+### Strengths
 
 
 
-\* Rich contextual understanding.
+* Rich contextual understanding.
 
-\* Suitable for public institutions and financial organisations.
+* Suitable for public institutions and financial organisations.
 
-\* Allows exploration of organisational behaviour.
-
-
-
-\### Limitations
+* Allows exploration of organisational behaviour.
 
 
 
-\* Limited generalisability.
-
-\* Does not directly produce a governance framework.
+### Limitations
 
 
 
-\---
+* Limited generalisability.
+
+* Does not directly produce a governance framework.
 
 
 
-\## Method C: Grounded Theory
+---
 
 
 
-\### Purpose
+## Method C: Grounded Theory
+
+
+
+### Purpose
 
 
 
@@ -152,7 +152,7 @@ To generate theory from empirical observations.
 
 
 
-\### Potential Contribution
+### Potential Contribution
 
 
 
@@ -160,35 +160,35 @@ Development of a theoretical explanation of cognitive dependency.
 
 
 
-\### Strengths
+### Strengths
 
 
 
-\* Appropriate for emerging phenomena.
+* Appropriate for emerging phenomena.
 
-\* Supports theory generation.
-
-
-
-\### Limitations
+* Supports theory generation.
 
 
 
-\* Does not inherently generate governance artefacts.
-
-\* Time intensive.
+### Limitations
 
 
 
-\---
+* Does not inherently generate governance artefacts.
+
+* Time intensive.
 
 
 
-\## Method D: Mixed Methods Research
+---
 
 
 
-\### Purpose
+## Method D: Mixed Methods Research
+
+
+
+### Purpose
 
 
 
@@ -196,7 +196,7 @@ To integrate quantitative and qualitative evidence.
 
 
 
-\### Potential Contribution
+### Potential Contribution
 
 
 
@@ -204,33 +204,33 @@ Combining dependency indicators with institutional perspectives.
 
 
 
-\### Strengths
+### Strengths
 
 
 
-\* Comprehensive understanding.
+* Comprehensive understanding.
 
-\* Supports triangulation.
+* Supports triangulation.
 
-\* Aligns with pragmatic research philosophy.
-
-
-
-\### Limitations
+* Aligns with pragmatic research philosophy.
 
 
 
-\* More complex research design.
-
-\* Requires multiple data collection strategies.
+### Limitations
 
 
 
-\---
+* More complex research design.
+
+* Requires multiple data collection strategies.
 
 
 
-\# 3. Method Evaluation Matrix
+---
+
+
+
+# 3. Method Evaluation Matrix
 
 
 
@@ -254,11 +254,11 @@ Combining dependency indicators with institutional perspectives.
 
 
 
-\---
+---
 
 
 
-\# 4. Selected Methodological Approach
+# 4. Selected Methodological Approach
 
 
 
@@ -266,11 +266,11 @@ The research adopts a combination of:
 
 
 
-\* Pragmatism (Research Paradigm)
+* Pragmatism (Research Paradigm)
 
-\* Mixed Methods Research
+* Mixed Methods Research
 
-\* Design Science Research (DSR)
+* Design Science Research (DSR)
 
 
 
@@ -282,11 +282,11 @@ Mixed Methods enables:
 
 
 
-\* Quantification of AI dependency.
+* Quantification of AI dependency.
 
-\* Identification of institutional patterns.
+* Identification of institutional patterns.
 
-\* Triangulation of evidence.
+* Triangulation of evidence.
 
 
 
@@ -294,11 +294,11 @@ Design Science Research enables:
 
 
 
-\* Construction of governance artefacts.
+* Construction of governance artefacts.
 
-\* Iterative refinement.
+* Iterative refinement.
 
-\* Practical applicability.
+* Practical applicability.
 
 
 
@@ -306,45 +306,15 @@ The combination allows the research to move beyond description and explanation t
 
 
 
-\---
+---
 
 
 
-\# 5. Proposed Research Design
+# 5. Proposed Research Design
 
 
 
-\## Phase 1 – Exploratory Analysis
-
-
-
-Activities:
-
-
-
-\* Literature review.
-
-\* Regulatory review.
-
-\* Analysis of AI governance frameworks.
-
-\* Identification of dependency dimensions.
-
-
-
-Expected Output:
-
-
-
-\* Initial conceptual model of Cognitive Infrastructure Dependency.
-
-
-
-\---
-
-
-
-\## Phase 2 – Empirical Investigation
+## Phase 1 – Exploratory Analysis
 
 
 
@@ -352,13 +322,13 @@ Activities:
 
 
 
-\* Institutional surveys.
+* Literature review.
 
-\* Expert interviews.
+* Regulatory review.
 
-\* Documentary analysis.
+* Analysis of AI governance frameworks.
 
-\* Case studies.
+* Identification of dependency dimensions.
 
 
 
@@ -366,17 +336,15 @@ Expected Output:
 
 
 
-\* Dependency indicators.
-
-\* Institutional dependency patterns.
+* Initial conceptual model of Cognitive Infrastructure Dependency.
 
 
 
-\---
+---
 
 
 
-\## Phase 3 – Artefact Design
+## Phase 2 – Empirical Investigation
 
 
 
@@ -384,11 +352,13 @@ Activities:
 
 
 
-\* Design of Cognitive Infrastructure Resilience Framework (CIRF).
+* Institutional surveys.
 
-\* Definition of governance principles.
+* Expert interviews.
 
-\* Definition of assessment dimensions.
+* Documentary analysis.
+
+* Case studies.
 
 
 
@@ -396,15 +366,17 @@ Expected Output:
 
 
 
-\* CIRF Version 1.0.
+* Dependency indicators.
+
+* Institutional dependency patterns.
 
 
 
-\---
+---
 
 
 
-\## Phase 4 – Evaluation
+## Phase 3 – Artefact Design
 
 
 
@@ -412,11 +384,11 @@ Activities:
 
 
 
-\* Expert validation.
+* Design of Cognitive Infrastructure Resilience Framework (CIRF).
 
-\* Stakeholder workshops.
+* Definition of governance principles.
 
-\* Comparative assessment.
+* Definition of assessment dimensions.
 
 
 
@@ -424,17 +396,45 @@ Expected Output:
 
 
 
-\* Refined CIRF.
-
-\* Governance recommendations.
+* CIRF Version 1.0.
 
 
 
-\---
+---
 
 
 
-\# 6. Final Methodological Decision
+## Phase 4 – Evaluation
+
+
+
+Activities:
+
+
+
+* Expert validation.
+
+* Stakeholder workshops.
+
+* Comparative assessment.
+
+
+
+Expected Output:
+
+
+
+* Refined CIRF.
+
+* Governance recommendations.
+
+
+
+---
+
+
+
+# 6. Final Methodological Decision
 
 
 
@@ -442,7 +442,7 @@ The selected methodological strategy is:
 
 
 
-\*\*Pragmatic Mixed Methods Research implemented through Design Science Research.\*\*
+**Pragmatic Mixed Methods Research implemented through Design Science Research.**
 
 
 
@@ -450,27 +450,27 @@ This combination provides the strongest alignment with the research objective of
 
 
 
-\---
+---
 
 
 
-\# References
+# References
 
 
 
-Creswell, J. W., \& Creswell, J. D. (2023). \*Research Design: Qualitative, Quantitative, and Mixed Methods Approaches\* (6th ed.). SAGE.
+Creswell, J. W., & Creswell, J. D. (2023). *Research Design: Qualitative, Quantitative, and Mixed Methods Approaches* (6th ed.). SAGE.
 
 
 
-Hevner, A. R., March, S. T., Park, J., \& Ram, S. (2004). Design science in information systems research. MIS Quarterly, 28(1), 75–105.
+Hevner, A. R., March, S. T., Park, J., & Ram, S. (2004). Design science in information systems research. MIS Quarterly, 28(1), 75–105.
 
 
 
-Yin, R. K. (2018). \*Case Study Research and Applications\* (6th ed.). SAGE.
+Yin, R. K. (2018). *Case Study Research and Applications* (6th ed.). SAGE.
 
 
 
-Glaser, B., \& Strauss, A. (1967). \*The Discovery of Grounded Theory\*. Aldine.
+Glaser, B., & Strauss, A. (1967). *The Discovery of Grounded Theory*. Aldine.
 
 
 
