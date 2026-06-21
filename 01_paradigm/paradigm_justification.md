@@ -246,5 +246,3 @@ NIST. (2023). \*Artificial Intelligence Risk Management Framework (AI RMF 1.0)\*
 
 Presidencia del Consejo de Ministros del Perú. (2026). \*Estrategia Nacional de Inteligencia Artificial 2026–2030\*.
 
-
-
