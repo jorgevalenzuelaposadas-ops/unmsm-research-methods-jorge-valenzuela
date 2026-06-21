@@ -232,8 +232,6 @@ Combining dependency indicators with institutional perspectives.
 
 # 3. Method Evaluation Matrix
 
-
-
 | Evaluation Criterion               | DSR    | Case Study | Grounded Theory | Mixed Methods |
 
 | ---------------------------------- | ------ | ---------- | --------------- | ------------- |
@@ -254,6 +252,7 @@ Combining dependency indicators with institutional perspectives.
 
 
 
+
 ---
 
 
@@ -262,7 +261,7 @@ Combining dependency indicators with institutional perspectives.
 
 
 
-The research adopts a combination of:
+he research adopts a combination of:
 
 
 
