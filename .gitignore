@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.venv/
+venv/
+*.log
+
+# Data should be tracked with DVC, not raw Git
+data/*.csv
+data/*.xlsx
+data/*.parquet
+data/*.zip
+
+# MLflow local artifacts
+mlruns/
