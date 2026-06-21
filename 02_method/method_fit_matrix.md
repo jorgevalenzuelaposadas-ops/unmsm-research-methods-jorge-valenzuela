@@ -233,24 +233,14 @@ Combining dependency indicators with institutional perspectives.
 # 3. Method Evaluation Matrix
 
 | Evaluation Criterion               | DSR    | Case Study | Grounded Theory | Mixed Methods |
-
 | ---------------------------------- | ------ | ---------- | --------------- | ------------- |
-
 | Understand emerging phenomenon     | Medium | High       | High            | High          |
-
 | Measure dependency levels          | Low    | Medium     | Low             | High          |
-
 | Explain organisational behaviour   | Medium | High       | High            | High          |
-
 | Design governance framework        | High   | Low        | Low             | Medium        |
-
 | Produce actionable recommendations | High   | Medium     | Medium          | High          |
-
 | Alignment with research problem    | High   | Medium     | Medium          | High          |
-
 | Doctoral-level contribution        | High   | Medium     | High            | High          |
-
-
 
 
 ---
