@@ -1,465 +1,211 @@
 # Method Fit Matrix
 
-
-
 **Course:** Research Methods and Scientific Integrity in AI and Advanced Technologies
-
 **Program:** Doctoral Program in Deep Technologies – UNMSM
-
 **Author:** Jorge M. Valenzuela P.
 
+---
 
+## 1. Research Problem
+
+Enterprise architecture metamodels — including the most widely adopted open notation standard — do not provide native constructs for representing AI initiatives, their technological characteristics, or their varying degrees of operational autonomy. As a result, EA practitioners cannot model AI initiatives with the same architectural precision applied to traditional application components, data assets, or technology infrastructure.
+
+This absence creates a structural gap with two concrete consequences. First, organizations cannot diagnose their current AI adoption state in architectural terms. Second, they cannot define integrated, cross-domain transformation roadmaps that connect AI initiative portfolios to existing business, application, data, and technology layers.
+
+The research seeks to address this gap by extending an enterprise architecture metamodel with new stereotypes, relationship types, and viewpoints for AI initiatives — formally specified and instantiated in ArchiMate — and by leveraging existing metamodel constructs to support the explicit definition of transformation roadmaps toward AI-augmented and AI-native organizational states.
 
 ---
 
+## 2. Candidate Research Methods
 
-
-# 1. Research Problem
-
-
-
-The increasing adoption of Artificial Intelligence by public institutions and regulated financial entities is creating a new form of dependency that extends beyond operational reliance.
-
-
-
-The central concern is not merely that organisations use external AI services, but that they may gradually lose internal strategic reasoning capabilities as cognitive functions become externalised to global AI infrastructures.
-
-
-
-This phenomenon is referred to in this research as **Cognitive Infrastructure Dependency (CID)**.
-
-
-
-The research seeks to understand, measure, and govern this emerging dependency while preserving organisational strategic agency.
-
-
+The following methodological alternatives were evaluated against the research problem.
 
 ---
 
+### Method A: Design Science Research (DSR)
 
+**Purpose:** To design and evaluate an artifact capable of solving a recognized and consequential real-world problem.
 
-# 2. Candidate Research Methods
+**Potential Contribution:** Construction and evaluation of a formal EA metamodel extension — new stereotypes, relationship types, viewpoints, and an ArchiMate profile — enabling practitioners to model AI initiative portfolios and transformation roadmaps.
 
+**Strengths:**
+- The artifact IS the research contribution — directly aligned with the objective of producing a deployable modeling extension.
+- Supports iterative construction and refinement cycles.
+- Strong precedent in Information Systems and Enterprise Architecture research.
+- Evaluation criteria (utility, novelty, rigor, applicability) match the type of contribution being made.
 
-
-The following methodological alternatives were evaluated.
-
-
-
-## Method A: Design Science Research (DSR)
-
-
-
-### Purpose
-
-
-
-To design and evaluate an artefact capable of addressing a real-world problem.
-
-
-
-### Potential Contribution
-
-
-
-Development of a Cognitive Infrastructure Resilience Framework (CIRF).
-
-
-
-### Strengths
-
-
-
-* Produces actionable solutions.
-
-* Suitable for governance framework design.
-
-* Strong alignment with enterprise architecture and digital governance.
-
-* Widely used in Information Systems research.
-
-
-
-### Limitations
-
-
-
-* May underemphasise social and organisational dimensions.
-
-* Requires empirical validation.
-
-
+**Limitations:**
+- Requires empirical validation beyond formal specification.
+- Evaluation of utility depends on practitioner judgment, introducing interpretive elements.
 
 ---
 
+### Method B: Case Study Research
 
+**Purpose:** To investigate a phenomenon within its real-world institutional context.
 
-## Method B: Case Study Research
+**Potential Contribution:** Understanding how organizations currently model (or fail to model) AI initiatives in their architecture practice, and what modeling capabilities practitioners actually need.
 
+**Strengths:**
+- Rich contextual understanding of practitioner needs and organizational constraints.
+- Suitable for demonstration of the metamodel extension in realistic settings.
+- Enables evidence-based requirements derivation from real EA programs.
 
-
-### Purpose
-
-
-
-To investigate a phenomenon within its real-world context.
-
-
-
-### Potential Contribution
-
-
-
-Understanding how AI dependency emerges inside institutions.
-
-
-
-### Strengths
-
-
-
-* Rich contextual understanding.
-
-* Suitable for public institutions and financial organisations.
-
-* Allows exploration of organisational behaviour.
-
-
-
-### Limitations
-
-
-
-* Limited generalisability.
-
-* Does not directly produce a governance framework.
-
-
+**Limitations:**
+- Does not produce a formal metamodel specification.
+- Limited generalizability across organizational contexts.
+- Supports the research but cannot be the primary method.
 
 ---
 
+### Method C: Grounded Theory
 
+**Purpose:** To generate theory from empirical observations.
 
-## Method C: Grounded Theory
+**Potential Contribution:** A theoretical explanation of why EA metamodels fail to represent AI initiatives and how practitioners adapt informally.
 
+**Strengths:**
+- Appropriate for emergent phenomena with limited prior theorization.
+- Supports theory generation from practitioner experience.
 
-
-### Purpose
-
-
-
-To generate theory from empirical observations.
-
-
-
-### Potential Contribution
-
-
-
-Development of a theoretical explanation of cognitive dependency.
-
-
-
-### Strengths
-
-
-
-* Appropriate for emerging phenomena.
-
-* Supports theory generation.
-
-
-
-### Limitations
-
-
-
-* Does not inherently generate governance artefacts.
-
-* Time intensive.
-
-
+**Limitations:**
+- Does not produce a formal metamodel artifact.
+- Not aligned with the primary objective of designing a reusable modeling extension.
+- Time-intensive relative to the contribution it would make to this specific problem.
 
 ---
 
+### Method D: Mixed Methods Research
 
+**Purpose:** To integrate quantitative and qualitative evidence within a single research design.
 
-## Method D: Mixed Methods Research
+**Potential Contribution:** Combining formal metamodel requirements analysis (analytical/quantitative) with interpretive practitioner validation (qualitative), enabling both rigorous specification and contextual evaluation.
 
+**Strengths:**
+- Comprehensive: supports requirements derivation, artifact construction, and evaluation in an integrated design.
+- Enables triangulation between formal analysis and expert judgment.
+- Aligns with a pragmatic epistemological stance.
 
-
-### Purpose
-
-
-
-To integrate quantitative and qualitative evidence.
-
-
-
-### Potential Contribution
-
-
-
-Combining dependency indicators with institutional perspectives.
-
-
-
-### Strengths
-
-
-
-* Comprehensive understanding.
-
-* Supports triangulation.
-
-* Aligns with pragmatic research philosophy.
-
-
-
-### Limitations
-
-
-
-* More complex research design.
-
-* Requires multiple data collection strategies.
-
-
+**Limitations:**
+- More complex research design.
+- Requires coordination across multiple data collection strategies and analytical approaches.
 
 ---
 
+## 3. Method Evaluation Matrix
 
-
-# 3. Method Evaluation Matrix
-
-| Evaluation Criterion               | DSR    | Case Study | Grounded Theory | Mixed Methods |
-| ---------------------------------- | ------ | ---------- | --------------- | ------------- |
-| Understand emerging phenomenon     | Medium | High       | High            | High          |
-| Measure dependency levels          | Low    | Medium     | Low             | High          |
-| Explain organisational behaviour   | Medium | High       | High            | High          |
-| Design governance framework        | High   | Low        | Low             | Medium        |
-| Produce actionable recommendations | High   | Medium     | Medium          | High          |
-| Alignment with research problem    | High   | Medium     | Medium          | High          |
-| Doctoral-level contribution        | High   | Medium     | High            | High          |
-
+| Evaluation Criterion                         | DSR    | Case Study | Grounded Theory | Mixed Methods |
+| -------------------------------------------- | ------ | ---------- | --------------- | ------------- |
+| Establish metamodel extension requirements   | Medium | High       | Medium          | High          |
+| Formally specify new constructs and relations| High   | Low        | Low             | Medium        |
+| Demonstrate applicability in real contexts   | High   | High       | Low             | High          |
+| Validate utility with EA practitioners       | High   | Medium     | Low             | High          |
+| Produce deployable modeling artifact         | High   | Low        | Low             | Medium        |
+| Alignment with research problem              | High   | Medium     | Low             | High          |
+| Doctoral-level contribution                  | High   | Medium     | High            | High          |
 
 ---
 
+## 4. Selected Methodological Approach
 
+The research adopts a combination of:
 
-# 4. Selected Methodological Approach
+- **Pragmatism** (research paradigm)
+- **Design Science Research** (primary methodology)
+- **Mixed Methods Research** (evaluative and empirical complement)
 
+No single methodology is sufficient to address the research problem in full.
 
+**Design Science Research** enables:
+- Construction of the core artifact — the formal metamodel extension.
+- Iterative design and refinement cycles.
+- Evaluation using established DSR quality criteria (utility, novelty, rigor, applicability).
 
-he research adopts a combination of:
+**Mixed Methods Research** enables:
+- Requirements derivation through systematic literature review (analytical) and expert interviews (qualitative).
+- Demonstration of the artifact via institutional case studies.
+- Triangulation between formal metamodel evaluation and practitioner-based utility assessment.
 
-
-
-* Pragmatism (Research Paradigm)
-
-* Mixed Methods Research
-
-* Design Science Research (DSR)
-
-
-
-The rationale is that no single methodology is sufficient to address the research problem.
-
-
-
-Mixed Methods enables:
-
-
-
-* Quantification of AI dependency.
-
-* Identification of institutional patterns.
-
-* Triangulation of evidence.
-
-
-
-Design Science Research enables:
-
-
-
-* Construction of governance artefacts.
-
-* Iterative refinement.
-
-* Practical applicability.
-
-
-
-The combination allows the research to move beyond description and explanation toward governance design.
-
-
+This combination allows the research to move from problem diagnosis through formal specification to demonstrated applicability — covering all three dimensions that a doctoral-level DSR contribution requires.
 
 ---
 
+## 5. Proposed Research Design
 
+### Phase 1 — Literature Review and Gap Analysis
 
-# 5. Proposed Research Design
+**Activities:**
+- Systematic literature review (PRISMA 2020) of EA metamodeling, AI classification frameworks, and enterprise AI governance.
+- Analysis of ArchiMate 3.2 specification to identify existing constructs and extension points.
+- Comparative analysis of adjacent work (Stantchev & Borovac, 2026; Ntentos et al., 2026).
 
-
-
-## Phase 1 – Exploratory Analysis
-
-
-
-Activities:
-
-
-
-* Literature review.
-
-* Regulatory review.
-
-* Analysis of AI governance frameworks.
-
-* Identification of dependency dimensions.
-
-
-
-Expected Output:
-
-
-
-* Initial conceptual model of Cognitive Infrastructure Dependency.
-
-
+**Expected Output:**
+- Documented evidence of the metamodel gap.
+- Initial set of metamodel extension requirements.
 
 ---
 
+### Phase 2 — Metamodel Design and Formalization
 
+**Activities:**
+- Derivation of new stereotype types, property types, and relationship types from Phase 1 requirements.
+- Formal specification of the metamodel extension using ArchiMate's profile mechanism.
+- Definition of new viewpoints for AI initiative portfolio mapping and transformation roadmap modeling.
 
-## Phase 2 – Empirical Investigation
-
-
-
-Activities:
-
-
-
-* Institutional surveys.
-
-* Expert interviews.
-
-* Documentary analysis.
-
-* Case studies.
-
-
-
-Expected Output:
-
-
-
-* Dependency indicators.
-
-* Institutional dependency patterns.
-
-
+**Expected Output:**
+- Formal metamodel extension specification (v1.0).
+- ArchiMate profile documentation.
 
 ---
 
+### Phase 3 — Demonstration via Institutional Case Studies
 
+**Activities:**
+- Application of the metamodel extension to real organizational scenarios in Peruvian public institutions and regulated financial entities.
+- Modeling of AS-IS (current state), intermediate (AI-augmented), and TO-BE (AI-native) architectural states.
+- Documentation of modeling patterns and roadmap definitions.
 
-## Phase 3 – Artefact Design
-
-
-
-Activities:
-
-
-
-* Design of Cognitive Infrastructure Resilience Framework (CIRF).
-
-* Definition of governance principles.
-
-* Definition of assessment dimensions.
-
-
-
-Expected Output:
-
-
-
-* CIRF Version 1.0.
-
-
+**Expected Output:**
+- Two institutional case study models demonstrating the artifact's applicability.
+- Identified refinements to the metamodel extension.
 
 ---
 
+### Phase 4 — Expert Evaluation and Refinement
 
+**Activities:**
+- Expert panel review with EA practitioners and AI architects using DSR evaluation criteria.
+- Utility assessment: can the extension support the modeling scenarios practitioners actually face?
+- Iterative refinement of the metamodel extension based on evaluation findings.
 
-## Phase 4 – Evaluation
-
-
-
-Activities:
-
-
-
-* Expert validation.
-
-* Stakeholder workshops.
-
-* Comparative assessment.
-
-
-
-Expected Output:
-
-
-
-* Refined CIRF.
-
-* Governance recommendations.
-
-
+**Expected Output:**
+- Validated metamodel extension (v2.0).
+- Evaluation report and governance recommendations for EA practitioners.
 
 ---
 
-
-
-# 6. Final Methodological Decision
-
-
+## 6. Final Methodological Decision
 
 The selected methodological strategy is:
 
-
-
 **Pragmatic Mixed Methods Research implemented through Design Science Research.**
 
-
-
-This combination provides the strongest alignment with the research objective of understanding, measuring, and governing Cognitive Infrastructure Dependency while preserving organisational strategic autonomy in AI-mediated environments.
-
-
+This combination provides the strongest alignment with the research objective: to extend an enterprise architecture metamodel with formal constructs for AI initiatives and to demonstrate and evaluate that extension in real organizational contexts. DSR produces the artifact; Mixed Methods ensures its requirements are grounded in evidence and its utility is validated through expert and case-based assessment.
 
 ---
 
-
-
-# References
-
-
+## References
 
 Creswell, J. W., & Creswell, J. D. (2023). *Research Design: Qualitative, Quantitative, and Mixed Methods Approaches* (6th ed.). SAGE.
 
+Hevner, A. R., March, S. T., Park, J., & Ram, S. (2004). Design science in information systems research. *MIS Quarterly, 28*(1), 75–105.
 
+Ntentos, E., Zdun, U., & Rinderle-Ma, S. (2026). RAD-AI: Rethinking architecture documentation for AI-augmented ecosystems. *Proceedings of the IEEE International Conference on Software Architecture (ICSA 2026)*.
 
-Hevner, A. R., March, S. T., Park, J., & Ram, S. (2004). Design science in information systems research. MIS Quarterly, 28(1), 75–105.
+Open Group. (2023). *ArchiMate 3.2 Specification*. The Open Group.
 
+Peffers, K., Tuunanen, T., Rothenberger, M. A., & Chatterjee, S. (2007). A design science research methodology for information systems research. *Journal of Management Information Systems, 24*(3), 45–77.
 
+Stantchev, V., & Borovac, D. (2026). A novel enterprise AI classification framework for business transformation: A structured literature review and integration of AI types and autonomy levels. *Information, 17*(7), 646. https://doi.org/10.3390/info17070646
 
-Yin, R. K. (2018). *Case Study Research and Applications* (6th ed.). SAGE.
-
-
-
-Glaser, B., & Strauss, A. (1967). *The Discovery of Grounded Theory*. Aldine.
-
-
-
+Yin, R. K. (2018). *Case Study Research and Applications: Design and Methods* (6th ed.). SAGE.
