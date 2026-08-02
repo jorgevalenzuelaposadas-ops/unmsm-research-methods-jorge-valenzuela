@@ -1,0 +1,5 @@
+outs:
+- md5: b874780a25593a7079d0a3ca73368721
+  size: 10088
+  hash: md5
+  path: survey_latam_2026_raw.xlsx
