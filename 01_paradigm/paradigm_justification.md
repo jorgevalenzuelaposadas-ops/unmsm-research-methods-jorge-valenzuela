@@ -1,5 +1,5 @@
-#Extending Enterprise Architecture Metamodels to Represent AI Initiatives: An ArchiMate Profile for AI Technology Type, Autonomy Level, and Transformation Roadmaps Toward AI-Native Organizations
-# Paradigm Justification Statement
+# Extending Enterprise Architecture Metamodels to Represent AI Initiatives: An ArchiMate Profile for AI Technology Type, Autonomy Level, and Transformation Roadmaps Toward AI-Native Organizations
+**Paradigm Justification Statement**
 
 **Course:** Research Methods and Scientific Integrity in AI and Advanced Technologies
 **Program:** Doctoral Program in Deep Technologies – UNMSM
